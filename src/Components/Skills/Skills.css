@@ -1,0 +1,61 @@
+.services{
+    padding: 0 3rem 0 3rem;
+    display: flex;
+    height: 90vh;
+    margin-bottom: 8rem;
+    margin-top: 9rem;
+    margin-bottom: 13rem;
+}
+.left-services{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.left-services>:nth-child(1){
+ color: var(--black);
+ font-weight: bold;
+ font-size: 2.5rem;
+}
+.left-services>:nth-child(2){
+    font-weight:100 ;
+    font-size:20px;
+    color: var(--gray);
+    margin-top: 10px; 
+}
+.s-button{
+   width: 8rem; 
+   height: 2rem;
+   margin-top:1rem ;
+}
+.right-services{
+    position: relative;
+}
+.right-services>*{
+    position: absolute;
+}
+/*blur*/
+.s-blur2{
+    left: 14rem;
+    top: 8rem;
+}
+.s-blur1{
+    top: 13rem;
+    left: -18rem;
+}
+@media screen and (max-width: 480px) {  /*for responsibness means my website is  view well in any smart phonne*/
+    .services{
+        margin-top: 0;
+        flex-direction: column;
+        gap: 5rem;
+        height: 66rem;
+        padding: 0;
+    }
+    .right-services{
+        display: flex;
+        flex-direction: column;
+        gap: 17rem;
+    }
+    .right-services>*{
+        position: static;
+    }
+}
