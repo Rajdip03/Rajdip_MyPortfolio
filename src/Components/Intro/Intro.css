@@ -1,0 +1,105 @@
+.intro{
+    display: flex;
+    height: 77vh;
+    margin-top: 6rem;
+}
+.intro-left{
+    display: flex;
+    flex: 1;
+    position: relative;
+    flex-direction: column;
+    gap: 2rem;
+}
+.intro-name{
+    display: flex;
+    flex-direction: column;
+}
+.intro-name>:nth-child(1){
+    font-weight: bold;
+    font-size: 3rem;
+    color: var(--black);
+}
+.intro-name>:nth-child(2){
+    font-weight: bold;
+    font-size: 3rem;
+    color: var(--yellow);
+}
+.intro-name>:nth-child(3){
+    font-weight:100 ;
+    font-size:20px;
+    color: var(--gray);
+   margin-top: 10px; 
+}
+.intro-button{
+    width: 6rem;
+    height: 2rem;
+}
+.intro-icons{
+    margin-top: 3rem;
+    display: flex;
+    gap: 0rem;
+}
+.intro-icons>*{
+    transform: scale(0.5); /*transform scale(0.5) means half size of images*/
+}
+.intro-icons>*:hover{
+    cursor: pointer; 
+}
+.intro-right{
+    display: flex;
+    flex: 1;
+    position: relative;
+}
+.intro-right>*{
+    position: absolute;
+    z-index: 1;
+}
+.intro-right>:nth-child(1){ /* for blue shape*/
+    transform: scale(0.69);
+    left: -15%;
+    top: -9%;
+}
+.intro-right>:nth-child(2){     /* for yellow shape*/
+    top: -4.6rem;
+    transform: scale(0.67);
+    left: -3rem;
+} 
+.intro-right>:nth-child(3){ 
+    position: relative;
+    left: 20%;
+    bottom: 4rem;
+    object-fit:cover;   
+    border-radius: 36%; 
+}
+.intro-right>:nth-child(4){
+    transform: scale(0.6);
+    top: -19%;
+    left: -24%;
+    border-radius: 50%;
+}
+.blur{
+    position: absolute;
+    height: 14rem;
+    width: 22rem;
+    border-radius: 50%;
+    background: #edd0ff;
+    z-index: -9;
+    top: -18%;
+    left: 56%;
+    filter: blur(72px);
+}
+@media screen and (max-width: 480px) {  /*for responsibness means my website is  view well in any smart phonne*/
+    .intro{
+        flex-direction: column;
+    }
+    .intro-right{
+        transform: scale(0.8);
+        left: -3rem;
+    }
+    .intro-right .blur{
+        display: none;
+    }
+    .FloatingDiv :nth-of-type(1){
+        top: -7rem !important;
+    }
+}
