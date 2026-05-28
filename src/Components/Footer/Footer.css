@@ -20,3 +20,34 @@
     display: flex;
     gap: 2rem;
 }
+@media screen and (max-width: 1024px) {
+  .footer {
+    margin: 0;
+  }
+  .f-content {
+    margin-top: 2rem;
+    gap: 2rem;
+    font-size: 14px;
+  }
+  .f-icons {
+    gap: 1rem;
+  }
+}
+@media screen and (max-width: 480px) {
+  .footer > img {
+    min-height: 150px;
+    object-fit: cover;
+  }
+  .f-content {
+    margin-top: 3.5rem;
+    gap: 1.5rem;
+    font-size: 14px;
+  }
+  .f-icons {
+    gap: 1.5rem;
+  }
+  .f-icons svg {
+    width: 2.2rem !important;
+    height: 2.2rem !important;
+  }
+}

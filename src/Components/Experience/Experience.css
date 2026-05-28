@@ -38,8 +38,25 @@
 }
 .achievment>span:nth-of-type(2){
     color: var(--orange);
-    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
 }
 .achievment>span:nth-of-type(1){
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+}
+@media screen and (max-width: 1024px) and (min-width: 481px) {
+  .experience {
+    gap: 3rem;
+    flex-wrap: wrap;
+    height: auto;
+  }
+}
+@media screen and (max-width: 480px) {
+  .experience {
+    flex-direction: column;
+    gap: 2rem;
+    height: auto;
+    margin-bottom: 4rem;
+  }
 }

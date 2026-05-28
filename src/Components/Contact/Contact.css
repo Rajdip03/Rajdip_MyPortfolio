@@ -51,4 +51,45 @@ textarea{
     top: 1rem;
     left: 8rem;
 }
+@media screen and (max-width: 1024px) and (min-width: 481px) {
+  .Contact-form {
+    flex-direction: column;
+    height: auto;
+    margin-top: 8rem;
+    gap: 3rem;
+    padding: 0 2rem;
+  }
+  .left-Contact {
+    align-items: center;
+    text-align: center;
+  }
+  .Contact-right .user {
+    width: 100%;
+    max-width: 20rem;
+  }
+}
+@media screen and (max-width: 480px) {
+  .Contact-form {
+    flex-direction: column;
+    height: auto;
+    margin-top: 5rem;
+    gap: 2rem;
+    padding: 0 1rem;
+  }
+  .left-Contact {
+    align-items: center;
+    text-align: center;
+  }
+  .left-Contact > :nth-child(1),
+  .left-Contact > :nth-child(2) {
+    font-size: 1.8rem;
+  }
+  .Contact-right > form {
+    width: 90%;
+  }
+  .Contact-right .user {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
 

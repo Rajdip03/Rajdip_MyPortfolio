@@ -21,6 +21,11 @@ const Projects =()=>{
                 spaceBetween={30}
                 slidesPerView={3}
                 grabCursor={true}
+                breakpoints={{
+                    0: { slidesPerView: 1 },
+                    481: { slidesPerView: 2 },
+                    1025: { slidesPerView: 3 },
+                }}
                 className="Projects-slider"
             >
                 <SwiperSlide>

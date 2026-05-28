@@ -17,3 +17,8 @@
 .FloatingDiv>img{
     transform: scale(0.4);
 }
+@media screen and (max-width: 480px) {
+  .FloatingDiv {
+    display: none !important;
+  }
+}

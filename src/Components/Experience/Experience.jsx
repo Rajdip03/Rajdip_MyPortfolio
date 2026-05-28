@@ -8,17 +8,17 @@ const Experience =()=>{
     return(
         <div className="experience" id="Experience">
             <div className="achievment">
-                <div className="circle"style={{color: darkMode? 'orange': ''}}>0+</div>
+                <div className="circle"style={{color: darkMode? 'orange': ''}}>1+</div>
                 <span>Years</span>
                 <span>Experience</span>
             </div>
             <div className="achievment">
-                <div className="circle"style={{color: darkMode? 'orange': ''}}>0+</div>
+                <div className="circle"style={{color: darkMode? 'orange': ''}}>3+</div>
                 <span>Completed</span>
                 <span>Projects</span>
             </div>
             <div className="achievment">
-                <div className="circle"style={{color: darkMode? 'orange': ''}}>0+</div>
+                <div className="circle"style={{color: darkMode? 'orange': ''}}>1+</div>
                 <span>Companies</span>
                 <span>Work</span>
             </div>

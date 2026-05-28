@@ -10,14 +10,19 @@
     gap: 2rem; /* gap 2rem(font size of root element)between two element(one is Rajdip Mondal , Toggle) in left div  */
 }
 .n-name{
-    font-weight: bold;
-    font-size: 1.3rem;
-    font-family:cursive;
+    color: var(--black);
+    font-weight: 800;
+    font-size: 1.5rem;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease;
+}
+.dark .n-name{
+    color: white;
 }
 .n-name:hover{
     cursor: pointer;
     color: var(--orange);
-
 }
 .n-right{
     display: flex;
@@ -36,22 +41,142 @@
     list-style: none; 
     cursor: pointer;
 }
-.n-list>ul>li{
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+.n-list ul li{
+    color: var(--black);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    transition: color 0.2s ease, transform 0.2s ease;
 }
-.n-list>ul>li:hover{
+.dark .n-list ul li,
+.dark .n-list ul a {
+    color: white;
+}
+.n-list ul li:hover,
+.n-list ul a:hover {
     cursor: pointer;
     color: var(--orange);
+    transform: translateY(-2px);
 }
 .n-button{
     flex: 2;
 }
-@media screen and (max-width: 480px) {  /*for responsibness means my website is  view well in any smart phonne*/
-    .n-list{
-        display: none;
-    }
-    .n-button{
-        display: none;
-    }
+
+/* Hamburger icon — hidden on desktop */
+.n-hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  z-index: 10;
+  padding: 4px;
+}
+.n-hamburger span {
+  width: 25px;
+  height: 3px;
+  background: var(--orange);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+/* Overlay behind mobile nav */
+.n-overlay {
+  display: none;
 }
 
+@media screen and (max-width: 1024px) {
+  .n-wrapper {
+    position: relative;
+    align-items: center;
+  }
+  .n-hamburger {
+    display: flex;
+    position: relative;
+    z-index: 100;
+  }
+  .n-hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5.5px);
+  }
+  .n-hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+  .n-hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5.5px);
+  }
+  .n-right {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 65%;
+    max-width: 300px;
+    height: 100vh;
+    background: white;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 5rem;
+    z-index: 99;
+    transition: right 0.35s ease;
+    box-shadow: -5px 0 20px rgba(0, 0, 0, 0.15);
+  }
+  .n-right.active {
+    right: 0;
+  }
+  .dark .n-right {
+    background: var(--black);
+  }
+  .n-list {
+    flex: unset;
+    width: 100%;
+  }
+  .n-list > ul {
+    flex-direction: column;
+    gap: 2rem;
+    margin: 0;
+    padding: 2rem;
+    align-items: flex-start;
+  }
+  .n-list ul li,
+  .n-list ul a {
+    font-size: 1.1rem;
+  }
+  .n-button {
+    margin: 1rem 2rem;
+    flex: unset;
+  }
+  .n-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 98;
+  }
+  .n-overlay.active {
+    display: block;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .n-right {
+    width: 100%;
+    max-width: 100%;
+    box-shadow: none;
+    justify-content: center;
+    padding-top: 0;
+  }
+  .n-list > ul {
+    align-items: center;
+    padding: 0;
+  }
+  .n-list ul li,
+  .n-list ul a {
+    font-size: 1.5rem;
+  }
+  .n-button {
+    width: 10rem;
+    height: 3rem;
+    font-size: 18px;
+    margin: 1.5rem 0;
+    flex: unset;
+  }
+}
